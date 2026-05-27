@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Read(//d/Freelance Projects/Clients data/**)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(echo \"Started dev server, PID $!\")",
+      "Bash(curl -s -w ' [HTTP %{http_code}]\\\\n' -X POST http://localhost:3000/api/quizzes -H 'Content-Type: application/json' -d '{\"creatorName\":\"\",\"questions\":[]}')",
+      "Bash(curl -s -w ' [HTTP %{http_code}]\\\\n' -X POST http://localhost:3000/api/quizzes -H 'Content-Type: application/json' -d '{\"creatorName\":\"X\",\"questions\":[{\"text\":\"Q\",\"options\":[\"only\"],\"correctIndex\":0}]}')",
+      "Bash(curl -s -w \" [HTTP %{http_code}]\\\\n\" http://localhost:3000/api/quizzes/doesnotexist)",
+      "Bash(curl -s -w \" [HTTP %{http_code}]\\\\n\" http://localhost:3000/create -o /dev/null)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(kill 656)",
+      "Bash(rm -f data/quiz.db data/quiz.db-wal data/quiz.db-shm data/quiz.db-journal dev-server.log)",
+      "Bash(ls -a data/)",
+      "PowerShell(Get-Process node -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force -ErrorAction SilentlyContinue)",
+      "Bash(rm -f data/quiz.db data/quiz.db-wal data/quiz.db-shm)",
+      "Bash(PORT=3007 npm run dev)",
+      "Bash(echo \"dev PID $!\")",
+      "Bash(rm -rf .next)",
+      "Bash(PORT=3009 npm run dev)"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+
+> know-me-quiz@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.18
+   - Local:        http://localhost:3013
+   - Network:      http://192.168.0.4:3013
+
+ ✓ Starting...
+ ✓ Ready in 1396ms
+ ○ Compiling / ...
+ ✓ Compiled / in 780ms (605 modules)
+ GET / 200 in 1105ms
+ ✓ Compiled /api/quizzes in 223ms (615 modules)
+ POST /api/quizzes 201 in 302ms
+ ✓ Compiled /quiz/[id] in 173ms (634 modules)
+ GET /quiz/s_mqB4_WaL 200 in 773ms
